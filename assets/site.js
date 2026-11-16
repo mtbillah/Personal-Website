@@ -168,4 +168,13 @@
     }
     render();
   });
+  /* ---- conference clip: plays muted while on screen; never autoplays for reduced motion ---- */
+  document.querySelectorAll('.photo__video').forEach((v) => {
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); return; }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } else { v.pause(); }
+      }), { threshold: 0.25 }).observe(v);
+    }
+  });
 })();
