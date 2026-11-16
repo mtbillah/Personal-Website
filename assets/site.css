@@ -527,3 +527,4 @@ h3 { font: var(--t-body-strong); letter-spacing: var(--ls-body); }
   .posters { grid-template-columns: 1fr; gap: var(--s-lg); }
   .event__title { font-size: 22px; line-height: 1.25; }
 }
+.sport .photo--handover img { object-position: 68% 55%; }
