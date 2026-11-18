@@ -372,7 +372,7 @@ h3 { font: var(--t-body-strong); letter-spacing: var(--ls-body); }
   .nav__links a { font: var(--t-body); min-height: 48px; padding-inline: 0; color: var(--body-on-dark); }
   .nav__links .nav__cta { margin: var(--s-sm) 0 0; min-height: 44px; justify-content: center; }
   .hero__grid { grid-template-columns: 1fr; gap: var(--s-xl); }
-  .hero__photo { order: -1; margin-inline: calc(var(--gutter) * -1); }
+  .hero__photo { order: -1; margin-inline: calc(var(--gutter) * -1); overflow: hidden; }
   .hero__photo img { box-shadow: none; aspect-ratio: 5 / 4; object-position: 50% 30%; }
   .hero { padding-top: 0; }
   .research__head, .pubs__head, .split, .themes__head, .thread, .exp__row { grid-template-columns: 1fr; gap: var(--s-md); }
