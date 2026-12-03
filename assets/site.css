@@ -528,3 +528,7 @@ h3 { font: var(--t-body-strong); letter-spacing: var(--ls-body); }
   .event__title { font-size: 22px; line-height: 1.25; }
 }
 .sport .photo--handover img { object-position: 68% 55%; }
+.sport .photo--bsrpc { align-self: start; }
+.sport .photo--bsrpc picture { flex: none; }
+.sport .photo--bsrpc img { height: auto; aspect-ratio: 3 / 2; object-position: 50% 50%; }
+@media (max-width: 833px) { .sport .photo--bsrpc + .sport__note { display: none; } }
